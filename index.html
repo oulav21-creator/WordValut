@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#151313" />
+  <meta name="description" content="WordVault — личное пространство для изучения английских слов." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>WordVault</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="WordVault — главная"><span class="brand-mark">W</span><span>WordVault</span></a>
+      <nav class="side-nav" aria-label="Основная навигация">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span>Главная</button>
+        <button class="nav-item" data-view="collections"><span class="nav-icon">▤</span>Коллекции</button>
+        <button class="nav-item" data-view="study"><span class="nav-icon">◉</span>Изучение</button>
+        <button class="nav-item" data-view="words"><span class="nav-icon">Aa</span>Все слова</button>
+        <button class="nav-item" data-view="stats"><span class="nav-icon">▥</span>Статистика</button>
+      </nav>
+      <div class="sidebar-bottom"><button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>Настройки</button><div class="sidebar-note">Твои слова. Твой темп.</div></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">W</span>WordVault</div><div class="topbar-right"><span class="today-label" id="todayLabel"></span><button class="avatar" aria-label="Профиль">R</button></div></header>
+      <section id="view-home" class="view active">
+        <div class="page-heading"><div><p class="eyebrow">ТВОЁ ПРОСТРАНСТВО ДЛЯ АНГЛИЙСКОГО</p><h1>Продолжим учиться?</h1><p class="muted">Небольшой шаг сегодня — большой результат со временем.</p></div><button class="primary-btn" data-action="add-word">＋ Добавить слово</button></div>
+        <div class="overview-grid">
+          <article class="panel due-panel"><div class="panel-label">К повторению сегодня</div><div class="due-row"><div><strong class="big-number" id="dueCount">0</strong><span class="muted">слов</span></div><button class="primary-btn" data-view="study">Начать повторение <span>→</span></button></div><div class="panel-foot"><span class="status-dot"></span><span id="dueHint">Добавь первые слова, чтобы начать</span></div></article>
+          <article class="panel progress-panel"><div class="panel-label">Всего в словаре</div><div class="progress-row"><div class="ring" id="progressRing"><span id="progressPercent">0%</span></div><div><strong class="medium-number" id="totalWords">0</strong><div class="muted">слов сохранено</div></div></div></article>
+          <article class="panel streak-panel"><div class="panel-label">Твой ритм</div><div class="streak-number"><span>✦</span><strong id="streakCount">0</strong><small>дней подряд</small></div><p class="muted">Регулярность важнее длительности.</p></article>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">ТВОЯ БИБЛИОТЕКА</p><h2>Коллекции</h2></div><button class="text-btn" data-view="collections">Все коллекции →</button></div>
+        <div class="collection-grid" id="homeCollections"></div>
+        <div class="section-heading"><div><p class="eyebrow">ПОСЛЕДНИЕ ДОБАВЛЕНИЯ</p><h2>Недавно добавлено</h2></div><button class="text-btn" data-view="words">Все слова →</button></div>
+        <div class="panel table-panel" id="recentWords"></div>
+      </section>
+
+      <section id="view-collections" class="view">
+        <div class="page-heading"><div><p class="eyebrow">ОРГАНИЗУЙ СЛОВАРЬ</p><h1>Коллекции</h1><p class="muted">Разделяй слова по уровням, темам и источникам.</p></div><button class="primary-btn" data-action="add-collection">＋ Новая коллекция</button></div>
+        <div class="collection-grid collection-grid-large" id="allCollections"></div>
+      </section>
+
+      <section id="view-words" class="view">
+        <div class="page-heading"><div><p class="eyebrow">ТВОЯ БАЗА ЗНАНИЙ</p><h1>Все слова</h1><p class="muted">Ищи, редактируй и пополняй свой словарь.</p></div><button class="primary-btn" data-action="add-word">＋ Добавить слово</button></div>
+        <div class="toolbar panel"><input id="wordSearch" class="search-input" placeholder="Поиск слова или перевода…" /><select id="wordCollectionFilter" class="select-input"><option value="all">Все коллекции</option></select></div>
+        <div class="panel table-panel" id="allWordsTable"></div>
+      </section>
+
+      <section id="view-study" class="view">
+        <div class="page-heading study-heading"><div><p class="eyebrow">ИНТЕРВАЛЬНОЕ ПОВТОРЕНИЕ</p><h1>Время вспомнить</h1><p class="muted">Вспоминай значение и честно оценивай, насколько легко получилось.</p></div><div class="study-counter" id="studyCounter">0 / 0</div></div>
+        <div class="study-wrap" id="studyArea"></div>
+      </section>
+
+      <section id="view-stats" class="view">
+        <div class="page-heading"><div><p class="eyebrow">ТВОЙ ПРОГРЕСС</p><h1>Статистика</h1><p class="muted">Смотри, как постепенно растёт твой словарь.</p></div></div>
+        <div class="stats-grid" id="statsCards"></div>
+        <article class="panel chart-panel"><div class="section-heading compact"><div><p class="eyebrow">АКТИВНОСТЬ</p><h2>Последние 7 дней</h2></div></div><div class="bar-chart" id="activityChart"></div></article>
+      </section>
+
+      <section id="view-settings" class="view">
+        <div class="page-heading"><div><p class="eyebrow">ПЕРСОНАЛИЗАЦИЯ</p><h1>Настройки</h1><p class="muted">Управляй своими данными и резервными копиями.</p></div></div>
+        <div class="settings-grid"><article class="panel setting-card"><h2>Резервная копия</h2><p class="muted">Сохрани слова и прогресс в JSON или восстанови их на другом устройстве.</p><div class="button-row"><button class="primary-btn" id="exportBtn">Экспортировать данные</button><button class="secondary-btn" id="importBackupBtn">Импортировать копию</button><input type="file" id="backupFile" accept=".json,application/json" hidden /></div></article><article class="panel setting-card"><h2>Импорт слов</h2><p class="muted">Поддерживаются CSV, TXT, JSON и SRT. Для CSV используй колонки: word, translation, example.</p><div class="button-row"><button class="secondary-btn" id="importWordsBtn">Выбрать файл</button><input type="file" id="wordsFile" accept=".csv,.txt,.json,.srt" hidden /></div></article><article class="panel setting-card danger-card"><h2>Очистить приложение</h2><p class="muted">Удалить все локальные слова, коллекции и статистику. Это действие нельзя отменить.</p><button class="danger-btn" id="clearBtn">Удалить все данные</button></article></div>
+      </section>
+      <footer class="app-footer">WordVault <span>·</span> Твой личный словарь</footer>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Мобильная навигация"><button class="active" data-view="home"><span>⌂</span>Главная</button><button data-view="collections"><span>▤</span>Коллекции</button><button data-view="study"><span>◉</span>Учить</button><button data-view="words"><span>Aa</span>Слова</button><button data-view="stats"><span>▥</span>Статистика</button></nav>
+
+  <dialog id="wordDialog" class="modal"><form id="wordForm" method="dialog"><div class="modal-head"><div><p class="eyebrow">ПОПОЛНИ СЛОВАРЬ</p><h2 id="wordDialogTitle">Новое слово</h2></div><button type="button" class="icon-btn" data-close="wordDialog">×</button></div><input type="hidden" id="editWordId" /><label>Английское слово<input id="wordInput" required maxlength="80" placeholder="например, assume" /></label><label>Перевод<input id="translationInput" required maxlength="160" placeholder="предполагать, считать" /></label><label>Пример предложения<textarea id="exampleInput" rows="2" placeholder="I assume he's already left."></textarea></label><label>Перевод примера<input id="exampleTranslationInput" placeholder="Я предполагаю, что он уже ушёл." /></label><label>Коллекция<select id="wordCollectionInput"></select></label><div class="modal-actions"><button type="button" class="secondary-btn" data-close="wordDialog">Отмена</button><button type="submit" class="primary-btn">Сохранить слово</button></div></form></dialog>
+
+  <dialog id="collectionDialog" class="modal"><form id="collectionForm" method="dialog"><div class="modal-head"><div><p class="eyebrow">ТВОЯ БИБЛИОТЕКА</p><h2>Новая коллекция</h2></div><button type="button" class="icon-btn" data-close="collectionDialog">×</button></div><label>Название<input id="collectionName" required maxlength="50" placeholder="Например, B1 или Interstellar" /></label><label>Описание<input id="collectionDescription" maxlength="100" placeholder="Короткое описание (необязательно)" /></label><div class="modal-actions"><button type="button" class="secondary-btn" data-close="collectionDialog">Отмена</button><button type="submit" class="primary-btn">Создать</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

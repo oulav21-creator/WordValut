@@ -1,0 +1,12 @@
+{
+  "name": "WordVault — English Vocabulary",
+  "short_name": "WordVault",
+  "description": "Личный словарь английских слов с интервальными повторениями",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151313",
+  "theme_color": "#151313",
+  "orientation": "any",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
