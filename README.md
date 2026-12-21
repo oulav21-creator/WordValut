@@ -25,10 +25,29 @@
 Очистка данных сайта/браузера может удалить локальную базу и книги. Регулярно создавайте ZIP-копию и храните ее отдельно от устройства. На разных устройствах данные независимы до ручного переноса резервной копии.
 
 
-## Visual update v13
+## Visual update v14
 
 The interface follows the approved Modern Library direction: warm graphite surfaces, deep burgundy accents, calm typography, restrained book-cover styling, thin dividers, and smooth gradients. The previous SVG fractal-noise background has been removed entirely.
 
 
-## Visual design v13
+## Visual design v14
 Editorial Library: warm chocolate and parchment palette, Cormorant Garamond editorial headings with Manrope interface text, burgundy accents, illustrated editorial image details, book-cover collection cards, and layered paper-like surfaces. No noise overlays or generic SaaS dashboard styling.
+
+
+## Visual update v14 — Editorial Library
+
+The home screen has been rebuilt around the approved Editorial Library reference: a large photographic editorial hero, a parchment daily-plan sheet, a current-reading feature, a compact monthly calendar, a personal archive panel, and editorial word/collection lists. The design uses the existing local editorial image assets and remains responsive on mobile. Core app navigation and data workflows are retained.
+
+## WordVault v15 — Editorial Library interiors
+
+This release extends the approved Editorial Library visual direction beyond the home screen:
+- Collections use illustrated catalogue-cover cards and parchment-style collection details.
+- All Words uses a warm archive-index surface with paper-toned search/filter controls and word rows.
+- Study uses a large parchment flashcard with restrained burgundy rating controls.
+- Reading uses a richly framed library introduction, book-cover cards, and a coordinated reader toolbar/settings surface.
+- Statistics uses archival report cards and a parchment activity chart.
+- Settings uses folio-like panels, with destructive actions visually separated.
+- Section mastheads use the existing bundled editorial artwork; no new external image dependencies were added.
+- Service worker shell cache is `wordvault-shell-v15`.
+
+Validation performed: `node --check app.js`, HTML ID uniqueness check (97 IDs, no duplicates), CSS brace-balance check, and ZIP integrity check. A full interactive Safari/macOS/iOS test has not been performed.

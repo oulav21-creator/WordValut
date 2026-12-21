@@ -185,3 +185,189 @@ body{font-family:Manrope,sans-serif;color:var(--text);background:#211813;backgro
 .stat-card,.chart-panel,.setting-card{background:linear-gradient(145deg,#392a22,#2b1f19);border:1px solid #72543d;border-radius:3px;box-shadow:var(--shadow)}.stat-card span{color:#c6a984;font:600 10px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase}.stat-card strong{font:600 42px 'Cormorant Garamond',serif;color:#f0dec1}.bar{background:linear-gradient(180deg,#c59a68,#762a36)}.bar-column small{color:#c2a582}.setting-card h2{font-size:29px;color:#f0dfc7}.setting-card p{color:#c3a98a}.modal{background:#ead9bd;color:#39271f;border:1px solid #a9855e;border-radius:3px;box-shadow:0 24px 70px #0009}.modal .eyebrow{color:#8c3d43}.modal h2{font:600 30px 'Cormorant Garamond',serif;color:#3b281f}.modal label{color:#604735}.modal input,.modal textarea,.modal select{background:#f3e8d5;color:#38271f;border:1px solid #b79b78;border-radius:2px}.modal .secondary-btn{background:#4a3428;color:#f2dfc2}.modal .primary-btn{background:#762a36}.app-footer{color:#9a7b5c;font:italic 16px 'Cormorant Garamond',serif}
 @media(max-width:1000px){.main-area{padding-left:28px;padding-right:28px}.overview-grid{grid-template-columns:1.2fr 1fr}.streak-panel{grid-column:1/-1;min-height:120px}.view#view-home>.page-heading{padding-right:24%}}
 @media(max-width:700px){.sidebar{display:none}.app-shell{display:block}.main-area{padding:0 17px 95px}.topbar{height:65px;margin-bottom:20px}.mobile-brand{display:flex;font:600 24px 'Cormorant Garamond',serif;padding:0}.brand-mark{width:31px;height:31px}.brand-wordmark small{font-size:6px;margin-top:5px}.topbar-right{font-size:14px}.page-heading{min-height:130px;padding:8px 0 17px;align-items:flex-start;flex-direction:column;gap:13px}.page-heading h1{font-size:43px}.view#view-home>.page-heading{min-height:230px;padding:32px 12px 22px;background:linear-gradient(90deg,rgba(33,24,19,.98),rgba(33,24,19,.78) 68%,rgba(33,24,19,.38)),url('assets/editorial-statue.jpg') right center/auto 100% no-repeat}.view#view-home>.page-heading h1{font-size:49px;max-width:330px}.view#view-home>.page-heading .muted{font-size:17px;max-width:280px}.view#view-home>.page-heading:before{top:10px;right:12px;font-size:7px}.view#view-home>.page-heading .primary-btn{align-self:flex-start}.overview-grid{grid-template-columns:1fr;gap:11px}.due-panel,.progress-panel,.streak-panel{min-height:135px;padding:18px}.streak-panel{grid-column:auto}.section-heading{margin-top:29px}.section-heading h2{font-size:27px}.word-row{grid-template-columns:1fr 1fr 32px;gap:8px;padding:12px}.word-row.header{display:none}.word-row>:nth-child(3){display:none}.word-main{font-size:19px}.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.collection-card{min-height:220px;padding:16px}.collection-card h3{font-size:25px}.collection-card p{font-size:13px}.collection-card .secondary-btn{font-size:9px;padding:9px}.reading-intro{min-height:190px;padding:23px 20px;background:linear-gradient(90deg,rgba(37,23,17,.97),rgba(37,23,17,.68)),url('assets/editorial-statue.jpg') right center/auto 100% no-repeat}.reading-intro h2{font-size:32px}.reading-mark{display:none}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book-card{padding:8px}.book-cover{padding:12px}.book-cover strong{font-size:21px}.bottom-nav{background:#1b130f;border-top:1px solid #79583e;grid-template-columns:repeat(6,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom)}.bottom-nav button{color:#c4a982;font-size:8px}.bottom-nav button.active{color:#f4dfbf;background:#762a36}.bottom-nav button span{font-size:17px}.toolbar{padding:9px;gap:7px}.search-input,.select-input{padding:10px;font-size:12px}.words-actions{display:flex;flex-wrap:wrap}.flashcard{min-height:310px;padding:26px 18px}.rating-row{gap:5px}.rating-btn{padding:10px 3px;font-size:10px}.stat-card{padding:18px}.settings-grid{grid-template-columns:1fr}}
+
+/* WordVault v14 — Editorial Library: composed editorial dashboard, not a SaaS card grid */
+.view#view-home>.editorial-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);min-height:365px;margin:0 0 24px;overflow:hidden;border:1px solid #73543d;background:#211711;box-shadow:0 22px 48px #08050470}
+.editorial-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#211711 0%,#211711 35%,rgba(33,23,17,.88) 49%,rgba(33,23,17,.08) 100%),url('assets/editorial-statue.jpg') right center/auto 100% no-repeat;z-index:0}
+.editorial-hero:after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,#c59b6d,transparent 70%)}
+.hero-copy{position:relative;z-index:2;padding:44px 0 38px 42px;max-width:660px;align-self:center}
+.hero-copy .eyebrow{color:#c79b75;letter-spacing:.25em}.hero-copy h1{font:500 clamp(54px,6.1vw,88px)/.91 'Cormorant Garamond',Georgia,serif;letter-spacing:-.045em;color:#f3e5d0;margin:18px 0 17px}.hero-copy h1 em{color:#d7b48b;font-weight:400}.hero-subtitle{max-width:410px;color:#d4bea2;font:italic 20px/1.35 'Cormorant Garamond',Georgia,serif;margin:0 0 25px}.hero-actions{display:flex;align-items:center;gap:24px}.hero-actions .primary-btn{padding:13px 20px}.hero-text-btn,.feature-link{border:0;background:none;color:#d8b98f;font:600 11px Manrope,sans-serif;letter-spacing:.06em}.hero-text-btn span{padding-left:6px;color:#b77a65}.hero-art{position:relative;z-index:1;min-height:100%;background:linear-gradient(90deg,rgba(33,23,17,.3),transparent 25%),url('assets/editorial-statue.jpg') center/cover no-repeat;opacity:.9}.hero-caption{position:absolute;right:18px;bottom:15px;color:#e6c69a;font:600 8px/1.7 Manrope,sans-serif;letter-spacing:.24em;text-align:right;text-shadow:0 2px 8px #000}
+.home-editorial-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1.15fr) minmax(205px,.68fr);gap:17px;align-items:stretch}
+.daily-sheet{position:relative;min-height:340px;overflow:hidden;background:#e8d5b5 url('assets/editorial-flower.jpg') right center/auto 100% no-repeat;color:#3b291f;border:1px solid #f0dfc4;box-shadow:8px 10px 0 #120b08,0 20px 34px #08050455}
+.daily-sheet:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ead9bc 0%,#ead9bc 48%,rgba(234,217,188,.78) 68%,rgba(234,217,188,.06) 100%)}
+.daily-sheet-copy{position:relative;z-index:1;padding:26px 24px;max-width:78%}.daily-sheet .eyebrow{color:#805b42}.daily-sheet h2{font:500 42px/.93 'Cormorant Garamond',serif;color:#3d291f;margin:13px 0 19px}.daily-tasks{display:grid;gap:8px;margin-bottom:19px}.daily-tasks>div{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;border-bottom:1px solid #8e6e4b55;padding:5px 0;color:#5a4332;font:500 13px 'Manrope',sans-serif}.task-mark{color:#9a4c4a;font-size:9px;letter-spacing:.1em}.daily-tasks strong{font:600 15px 'Cormorant Garamond',serif;color:#6d302f}.paper-button{border:0;background:#762a36;color:#f5e5ce;padding:11px 15px;font:700 10px Manrope,sans-serif;box-shadow:3px 4px 0 #b48b69}.paper-button span{margin-left:10px}
+.reading-feature{position:relative;isolation:isolate;min-height:340px;overflow:hidden;padding:22px 23px;border:1px solid #75533e;background:linear-gradient(135deg,#3b2a21,#201611 85%);box-shadow:0 18px 36px #08050455}.reading-feature:before{content:"";position:absolute;z-index:-1;inset:0;background:url('assets/editorial-books.jpg') center bottom/100% auto no-repeat;opacity:.38;mask-image:linear-gradient(180deg,transparent 5%,#000 100%)}.reading-feature:after{content:"";position:absolute;z-index:-1;right:-20px;top:-35px;width:210px;height:210px;background:url('assets/editorial-statue.jpg') center/cover no-repeat;opacity:.14;filter:sepia(.4)}.feature-topline{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #a17b5966;padding-bottom:13px}.feature-topline .eyebrow{margin:0;color:#d2ae7e}.feature-link{font-size:9px}.current-book-content{display:flex;align-items:center;gap:18px;padding:24px 0 0}.feature-book-placeholder,.feature-book-cover{width:112px;height:166px;flex:none;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:15px 10px;background:linear-gradient(145deg,#8c4a48,#3b2020 70%);border:1px solid #c29a6d;box-shadow:inset 0 0 0 5px #4a2a25,inset 0 0 0 6px #b58b5e,5px 7px 0 #100a08;color:#f2d9ae}.feature-book-placeholder span,.feature-book-cover span{font:italic 28px 'Cormorant Garamond',serif}.feature-book-placeholder small,.feature-book-cover small{font:600 7px Manrope,sans-serif;letter-spacing:.13em}.feature-book-cover{cursor:pointer}.feature-book-cover strong{font:600 17px/1.05 'Cormorant Garamond',serif;text-align:center}.feature-book-details{min-width:0}.feature-book-details h2{font:500 29px/1 'Cormorant Garamond',serif;color:#f0dfc6;margin:0 0 8px}.feature-book-details p{font:italic 15px 'Cormorant Garamond',serif;color:#c5a988;margin:0 0 12px}.feature-progress{height:3px;background:#604839;margin-bottom:14px}.feature-progress span{display:block;height:100%;background:#c59b6d}.feature-continue{border:1px solid #98734f;background:#e4cfad;color:#3a281f;padding:9px 12px;font:700 9px Manrope,sans-serif}.current-book-content:has(.feature-book-placeholder){padding-top:30px}.current-book-content:has(.feature-book-placeholder)>div:last-child{max-width:240px}.current-book-content:has(.feature-book-placeholder) h2{font:italic 500 31px/1 'Cormorant Garamond',serif;color:#efdfc6}.current-book-content:has(.feature-book-placeholder) p{font:15px 'Cormorant Garamond',serif;color:#c3a486}
+.home-side-column{display:grid;grid-template-rows:1.12fr .88fr;gap:15px}.calendar-sheet{padding:20px 18px;background:#e8d8bc;color:#3b291f;border:1px solid #f2e3ca;box-shadow:5px 7px 0 #130b08}.calendar-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.calendar-heading .eyebrow{color:#896345;margin:0;font-size:8px}.calendar-heading strong{font:600 14px 'Cormorant Garamond',serif;color:#5b3829}.mini-calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;font:500 10px Manrope,sans-serif}.mini-calendar span{height:20px;display:grid;place-items:center;color:#5c4938}.mini-calendar .cal-head{font-size:7px;color:#98795b}.mini-calendar .today{background:#762a36;color:#f8e8d2;border-radius:50%;font-weight:800}.calendar-foot{display:flex;align-items:center;gap:7px;border-top:1px solid #ad8b6855;padding-top:10px;margin-top:11px;color:#72543d;font:13px 'Cormorant Garamond',serif}.calendar-foot b{font-size:18px;color:#762a36}.calendar-dot{width:6px;height:6px;background:#8b3540;border-radius:50%}
+.library-stat-sheet{padding:18px 19px;background:linear-gradient(145deg,#34251d,#251a15);border:1px solid #705039;box-shadow:0 12px 25px #08050444}.library-stat-sheet>.eyebrow{color:#c6a174;font-size:8px}.archive-stat{display:flex;align-items:center;gap:13px;margin:8px 0 10px}.archive-stat strong{font:500 49px/.9 'Cormorant Garamond',serif;color:#f0dec3}.archive-stat span{font:13px/1.2 'Cormorant Garamond',serif;color:#c2a787}.archive-progress{height:4px;background:#554034}.archive-progress span{display:block;height:100%;width:0;background:#b98b60}.archive-bottom{display:flex;justify-content:space-between;margin-top:7px;color:#bca184;font:10px Manrope,sans-serif}.archive-bottom strong{color:#e2c39a}
+.home-lower-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr);gap:28px;margin-top:8px}.home-lower-grid .section-heading{margin-top:30px}.home-lower-grid .section-heading h2{font-size:30px}.home-collection-list{display:grid;gap:0;border-top:1px solid #806047}.home-collection-item{position:relative;display:grid;grid-template-columns:35px 1fr auto 20px;gap:10px;align-items:center;text-align:left;padding:13px 10px;border:0;border-bottom:1px solid #80604788;background:transparent;color:#ecd9bb;cursor:pointer}.home-collection-item:hover{background:#ffffff08}.collection-index{font:italic 15px 'Cormorant Garamond',serif;color:#b18a62}.collection-name{font:500 20px 'Cormorant Garamond',serif}.home-collection-item small{font:10px Manrope,sans-serif;color:#ad9276}.home-collection-item b{color:#c39769;font-weight:400}.collection-tone-1 .collection-index{color:#a76b70}.collection-tone-2 .collection-index{color:#87906d}.home-collection-empty{padding:18px 12px;border:1px solid #6c503a;color:#bda487;font:italic 17px 'Cormorant Garamond',serif}.home-collection-empty .text-btn{display:block;margin-top:8px}
+/* Bring the other screens into the same editorial world without changing their behavior. */
+.view:not(#view-home)>.page-heading{border-bottom:1px solid #76583e;padding-bottom:22px}.view:not(#view-home)>.page-heading h1{font-size:clamp(48px,5vw,70px)}.view#view-collections .collection-card{min-height:310px}.view#view-collections .collection-card h3{font-size:34px}.view#view-collections .collection-card p{font-size:17px}.view#view-collections .collection-card .secondary-btn{margin-top:16px}.view#view-words .toolbar{box-shadow:7px 8px 0 #120b08}.view#view-stats .stats-grid{gap:17px}.view#view-stats .stat-card{min-height:140px;padding:24px}.view#view-reading .book-card{background:#e5d2b2;color:#3a281f}.view#view-reading .book-card-info strong{color:#3a281f}.view#view-reading .book-card-info small{color:#74583f}
+@media(max-width:1100px){.home-editorial-grid{grid-template-columns:1fr 1fr}.home-side-column{grid-column:1/-1;grid-template-columns:1fr 1fr;grid-template-rows:auto}.calendar-sheet,.library-stat-sheet{min-height:170px}.home-lower-grid{grid-template-columns:1fr}.view#view-home>.editorial-hero{grid-template-columns:1fr minmax(260px,.75fr)}}
+@media(max-width:700px){.view#view-home>.editorial-hero{display:block;min-height:510px;margin-left:-1px;margin-right:-1px}.editorial-hero:before{background:linear-gradient(180deg,rgba(30,20,15,.2) 0%,#211711 60%,#211711 100%),url('assets/editorial-statue.jpg') center top/auto 270px no-repeat}.hero-art{position:absolute;inset:0 0 auto;height:270px;background:transparent}.hero-copy{padding:250px 22px 27px}.hero-copy h1{font-size:53px;line-height:.9;margin:11px 0}.hero-subtitle{font-size:17px;margin-bottom:18px}.hero-actions{gap:15px;flex-wrap:wrap}.home-editorial-grid{grid-template-columns:1fr;gap:15px}.daily-sheet,.reading-feature{min-height:310px}.daily-sheet-copy{max-width:78%;padding:23px 19px}.daily-sheet h2{font-size:37px}.home-side-column{grid-column:auto;grid-template-columns:1fr 1fr;gap:12px}.calendar-sheet,.library-stat-sheet{min-height:170px;padding:14px 12px}.calendar-heading{display:block}.calendar-heading strong{display:block;margin-top:4px}.mini-calendar{gap:2px;font-size:9px}.mini-calendar span{height:18px}.archive-stat strong{font-size:40px}.home-lower-grid{display:block}.home-lower-grid .section-heading{margin-top:26px}.home-collection-item{grid-template-columns:27px 1fr auto 16px;padding:12px 4px}.collection-name{font-size:18px}.view:not(#view-home)>.page-heading h1{font-size:46px}.view#view-collections .collection-card{min-height:230px}.view#view-collections .collection-card h3{font-size:26px}.view#view-collections .collection-card p{font-size:13px}}
+
+/* WordVault v15 — complete Editorial Library interiors */
+/* Shared editorial mastheads for every inner section */
+.view:not(#view-home)>.page-heading{
+  position:relative;isolation:isolate;min-height:190px;padding:24px 30px 25px;margin:0 0 28px;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;overflow:hidden;
+  border:1px solid #795b42;border-bottom:2px solid #b18a60;
+  background:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.91) 46%,rgba(31,20,15,.2) 100%),url('assets/editorial-books.jpg') right 42%/auto 145% no-repeat;
+  box-shadow:0 12px 30px #09050355,inset 0 -35px 45px -42px #d4ae7a;
+}
+.view:not(#view-home)>.page-heading:after{content:'THE LANGUAGE ARCHIVE';position:absolute;right:22px;top:18px;color:#d0ad7e;font:700 8px Manrope,sans-serif;letter-spacing:.24em;opacity:.85}
+.view:not(#view-home)>.page-heading>*{position:relative;z-index:1}
+.view:not(#view-home)>.page-heading h1{font:500 clamp(46px,5vw,68px)/.95 'Cormorant Garamond',Georgia,serif;letter-spacing:-.035em;color:#f1e1ca;margin:8px 0 9px}
+.view:not(#view-home)>.page-heading .eyebrow{color:#d2a27e}
+.view:not(#view-home)>.page-heading .muted{color:#d0b99d;font:italic 17px 'Cormorant Garamond',serif}
+#view-collections>.page-heading{background-image:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.84) 45%,rgba(31,20,15,.12) 100%),url('assets/editorial-statue.jpg')}
+#view-words>.page-heading{background-image:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.88) 50%,rgba(31,20,15,.18) 100%),url('assets/editorial-flower.jpg')}
+#view-study>.page-heading{background-image:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.9) 50%,rgba(31,20,15,.2) 100%),url('assets/editorial-window.jpg')}
+#view-reading>.page-heading{background-image:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.78) 50%,rgba(31,20,15,.08) 100%),url('assets/editorial-books.jpg')}
+#view-stats>.page-heading{background-image:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.82) 52%,rgba(31,20,15,.14) 100%),url('assets/editorial-window.jpg')}
+#view-settings>.page-heading{background-image:linear-gradient(90deg,rgba(28,18,14,.98) 0%,rgba(31,20,15,.88) 50%,rgba(31,20,15,.12) 100%),url('assets/editorial-flower.jpg')}
+
+/* Collections: richly framed catalogue cards */
+#view-collections .collection-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+#view-collections .collection-card{min-height:320px;padding:27px 25px 22px;border:1px solid #a17a55;box-shadow:8px 10px 0 #120b08,0 20px 34px #08050466;transition:transform .25s,box-shadow .25s}
+#view-collections .collection-card:hover{transform:translateY(-5px);box-shadow:10px 14px 0 #120b08,0 25px 42px #08050477}
+#view-collections .collection-card h3{font-size:clamp(29px,3vw,38px);line-height:.98;text-shadow:0 2px 12px #160b09}
+#view-collections .collection-card p{max-width:90%;font-size:16px;line-height:1.35;text-shadow:0 1px 8px #160b09}
+#view-collections .collection-progress{height:4px;margin-top:18px;background:#f2dfc455}
+#view-collections .collection-controls button{width:29px;height:29px;border-radius:2px}
+#view-collections .collection-detail-meta{background:#e8d7ba;color:#5a4130;border:1px solid #c5a77e;border-radius:2px;box-shadow:5px 6px 0 #130b08;padding:17px 20px}
+#view-collections .collection-detail-meta strong{color:#422b20;font:500 24px 'Cormorant Garamond',serif}
+#view-collections #collectionWordsTable{background:#ead9bd;color:#3c2b21;border:1px solid #c5a77e;border-radius:2px;box-shadow:7px 8px 0 #120b08}
+#view-collections #collectionWordsTable .word-main{color:#39271e}
+#view-collections #collectionWordsTable .word-row:not(.header)>:nth-child(2){color:#654a35}
+#view-collections #collectionWordsTable .word-sub{color:#80674f}
+#view-collections #collectionWordsTable .word-row{border-bottom-color:#a88b6855}
+#view-collections #collectionWordsTable .word-row.header{color:#8b6a4b}
+#view-collections #collectionWordsTable .tiny-btn{background:#dfc8a6;color:#5a382b;border-color:#a98a64}
+
+/* Dictionary: archive index on warm paper */
+#view-words .toolbar{display:flex;gap:12px;padding:16px 18px;margin-bottom:18px;background:#e8d7ba;border:1px solid #c3a47c;border-radius:2px;box-shadow:6px 7px 0 #120b08}
+#view-words .search-input,#view-words .select-input{background:#f2e6d2;color:#463326;border:1px solid #b99a72;border-radius:1px;min-height:43px}
+#view-words .search-input::placeholder{color:#92785d}
+#view-words .table-panel{background:#ead9bd;color:#3c2b21;border:1px solid #c4a57d;border-radius:2px;box-shadow:8px 9px 0 #120b08;overflow:hidden}
+#view-words .word-row{grid-template-columns:minmax(150px,1.1fr) minmax(140px,1fr) minmax(110px,.8fr) 70px;padding:17px 21px;border-bottom:1px solid #b89a7655}
+#view-words .word-row.header{background:#dfc8a6;color:#846647;font:700 9px Manrope,sans-serif;letter-spacing:.18em}
+#view-words .word-main{font:600 23px 'Cormorant Garamond',serif;color:#3b281f}
+#view-words .word-row:not(.header)>:nth-child(2){font:500 18px 'Cormorant Garamond',serif;color:#674a34}
+#view-words .word-sub{color:#8a7057}
+#view-words .tiny-btn{background:#dfc8a6;border:1px solid #b3946c;color:#5a382b;border-radius:2px}
+#view-words .empty-state{color:#70553d;padding:42px 20px;font-family:'Cormorant Garamond',serif;font-size:19px}
+
+/* Study: a quiet, tactile flashcard on a library desk */
+#view-study .study-heading{align-items:flex-end}
+#view-study .study-counter{align-self:flex-end;margin-bottom:4px;padding:9px 15px;border:1px solid #9a7652;background:#2d2019;color:#e8cfaa;font:500 22px 'Cormorant Garamond',serif}
+#view-study .mode-picker{color:#c6a987;font:600 11px Manrope,sans-serif}
+#view-study .mode-picker .select-input{background:#291d17;color:#ead8bd;border:1px solid #795a3e;border-radius:1px}
+#view-study .study-wrap{max-width:920px;margin:0 auto;padding:10px 0 30px}
+#view-study .flashcard{position:relative;min-height:480px;padding:52px 55px 35px;background:linear-gradient(135deg,#f0dfc2,#e3cba6 70%,#d1b58a);border:1px solid #fff0d6;border-radius:2px;color:#3c291f;box-shadow:12px 14px 0 #110a07,0 28px 55px #08050488;overflow:hidden}
+#view-study .flashcard:before{content:'WORDVAULT  ·  VOCABULARY STUDY';position:absolute;left:55px;right:55px;top:23px;padding-bottom:12px;border-bottom:1px solid #a9876255;color:#8b6b4c;font:700 8px Manrope,sans-serif;letter-spacing:.22em}
+#view-study .flashcard:after{content:'✦';position:absolute;right:35px;bottom:15px;color:#9e7954;font:100px 'Cormorant Garamond',serif;opacity:.16;pointer-events:none}
+#view-study .flashcard-collection{display:inline-block;margin-top:20px;padding:5px 10px;border:1px solid #b69670;color:#8b6546;font:700 9px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#view-study .flash-word{margin:55px 0 14px;font:500 clamp(52px,8vw,88px)/.95 'Cormorant Garamond',serif;color:#3d281e;letter-spacing:-.04em}
+#view-study .flash-hint{color:#8c6b4d;font:italic 17px 'Cormorant Garamond',serif}
+#view-study .pronounce{background:transparent;border:0;color:#8c5549;font-size:20px}
+#view-study .reveal-btn{margin-top:32px;background:#762a36;border:1px solid #a76d66;box-shadow:4px 5px 0 #b18b65}
+#view-study .flash-answer{position:relative;z-index:1;margin-top:24px;padding-top:22px;border-top:1px solid #b69670}
+#view-study .flash-translation{font:500 35px 'Cormorant Garamond',serif;color:#4a3023}
+#view-study .flash-example,#view-study .flash-example-translation{font:italic 17px 'Cormorant Garamond',serif;color:#75583f}
+#view-study .rating-row{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px}
+#view-study .rating-btn{min-height:66px;background:#4b3328;border:1px solid #a17a54;border-radius:1px;color:#f4e3c8;font:600 13px Manrope,sans-serif}
+#view-study .rating-btn small{display:block;color:#d5b993;margin-top:4px;font:12px 'Cormorant Garamond',serif}
+#view-study .rating-btn.easy{background:#762a36;border-color:#a76d66}
+#view-study .study-empty{min-height:320px;padding:45px;text-align:center;background:#e8d7ba;color:#493326;border:1px solid #c3a47c;border-radius:2px;box-shadow:8px 10px 0 #120b08}
+#view-study .study-empty h2{font:500 42px 'Cormorant Garamond',serif;color:#422b20}
+#view-study .study-empty p{color:#785d43;font:italic 18px 'Cormorant Garamond',serif}
+
+/* Reading: a real catalogue shelf, not generic app tiles */
+#view-reading .reading-intro{position:relative;isolation:isolate;min-height:220px;padding:34px 38px;border:1px solid #98724e;border-radius:2px;background:linear-gradient(90deg,#2c1c15 0%,rgba(43,27,19,.93) 48%,rgba(43,27,19,.22) 100%),url('assets/editorial-books.jpg') right center/auto 150% no-repeat;box-shadow:8px 10px 0 #120b08,0 20px 35px #08050455}
+#view-reading .reading-intro h2{font:500 clamp(30px,3vw,43px)/1.05 'Cormorant Garamond',serif;color:#f0dfc6}
+#view-reading .reading-intro p{font:italic 17px 'Cormorant Garamond',serif;color:#d0b594}
+#view-reading .reading-mark{border:1px solid #b08a5d;color:#d1ad7e;opacity:.85;transform:rotate(-7deg);font-family:'Cormorant Garamond',serif}
+#view-reading .book-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+#view-reading .book-card{position:relative;padding:14px;background:#e7d4b5;border:1px solid #c3a078;border-radius:2px;box-shadow:7px 8px 0 #120b08,0 15px 28px #08050455}
+#view-reading .book-cover{position:relative;aspect-ratio:4/4.7;padding:20px;border:1px solid #d2b88e;border-radius:0;background:linear-gradient(145deg,#6e3a35,#2d1d1b 80%);box-shadow:inset 0 0 0 5px #3d2922,inset 0 0 0 6px #b58b5e,4px 6px 0 #8e7152}
+#view-reading .book-cover:after{content:'';position:absolute;inset:13px;border:1px solid #d5b98266;pointer-events:none}
+#view-reading .book-cover:nth-child(3n){background:linear-gradient(145deg,#566044,#252a20 80%)}
+#view-reading .book-cover:nth-child(3n+2){background:linear-gradient(145deg,#76502e,#2e2119 80%)}
+#view-reading .book-cover-mark{font:italic 27px 'Cormorant Garamond',serif;color:#e7cca0}
+#view-reading .book-cover strong{font:600 25px/1 'Cormorant Garamond',serif;color:#f2dfbd;z-index:1}
+#view-reading .book-cover small{color:#d5b987;z-index:1}
+#view-reading .book-card-info{color:#3e2b20;padding:14px 5px 5px}
+#view-reading .book-card-info strong{font:600 20px 'Cormorant Garamond',serif;color:#3e2b20}
+#view-reading .book-card-info small{color:#7b6046}
+#view-reading .book-card-info .text-btn{color:#762a36}
+#view-reading .book-remove{right:20px;top:20px;background:#2a1b16;color:#f0d9b8;border:1px solid #b28a5e;border-radius:0}
+#view-reading .reader-panel{border:1px solid #9a7652;border-radius:2px;background:#2b201a;box-shadow:8px 10px 0 #120b08}
+#view-reading .reader-toolbar{padding:16px 20px;border-bottom:1px solid #78583e}
+#view-reading .reader-toolbar>strong{font:600 23px 'Cormorant Garamond',serif;color:#f0dfc6}
+#view-reading .reader-settings{background:#e8d7ba;color:#4a3426;border-bottom:1px solid #b99a72}
+#view-reading .reader-settings label{color:#654b35}
+#view-reading .reader-settings select{background:#f2e6d2;color:#493326;border:1px solid #b99a72;border-radius:1px}
+#view-reading .reader-content{border:12px solid #3a291f;background:#eadcc4;color:#3c2b20}
+#view-reading .reader-tip{color:#c5a987;font:italic 15px 'Cormorant Garamond',serif}
+
+/* Statistics: archival report with paper figures and engraved chart */
+#view-stats .stats-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin:0 0 25px}
+#view-stats .stat-card{min-height:150px;padding:20px 18px;background:#e8d7ba;color:#493326;border:1px solid #c5a77e;border-radius:2px;box-shadow:5px 6px 0 #120b08;position:relative;overflow:hidden}
+#view-stats .stat-card:after{content:'✦';position:absolute;right:8px;bottom:-24px;color:#9c7956;font:70px 'Cormorant Garamond',serif;opacity:.15}
+#view-stats .stat-card span{display:block;color:#87684a;font:700 9px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+#view-stats .stat-card strong{display:block;margin-top:18px;color:#422b20;font:500 42px 'Cormorant Garamond',serif}
+#view-stats .chart-panel{padding:24px 28px 30px;background:linear-gradient(135deg,#ead9bd,#ddc39d);color:#493326;border:1px solid #c5a77e;border-radius:2px;box-shadow:8px 9px 0 #120b08}
+#view-stats .chart-panel .section-heading{border-color:#b99a72;margin:0 0 20px}
+#view-stats .chart-panel .section-heading h2{color:#422b20;font:500 32px 'Cormorant Garamond',serif}
+#view-stats .chart-panel .eyebrow{color:#8d6948}
+#view-stats .bar-chart{min-height:220px;align-items:end;border-bottom:1px solid #b99a72;background:repeating-linear-gradient(to bottom,transparent 0,transparent 49px,#a98a6650 50px)}
+#view-stats .bar{background:linear-gradient(180deg,#9a4850,#642a35);border:1px solid #a66c60;box-shadow:2px 2px 0 #b89a72}
+#view-stats .bar-column small{color:#785c42;font:600 10px Manrope,sans-serif}
+
+/* Settings: archival folio panels */
+#view-settings .settings-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:22px;align-items:start}
+#view-settings .setting-card{position:relative;overflow:hidden;padding:28px 30px;background:#e8d7ba;color:#493326;border:1px solid #c5a77e;border-radius:2px;box-shadow:8px 9px 0 #120b08}
+#view-settings .setting-card:before{content:'WORDVAULT  /  ARCHIVE';display:block;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid #b99a72;color:#96734f;font:700 8px Manrope,sans-serif;letter-spacing:.2em}
+#view-settings .setting-card h2{font:500 34px 'Cormorant Garamond',serif;color:#432d21;margin:0 0 10px}
+#view-settings .setting-card .muted{color:#765a41;font:italic 17px 'Cormorant Garamond',serif;line-height:1.45}
+#view-settings .setting-card .secondary-btn{background:#dfc8a6;color:#533a29;border:1px solid #ad8b63}
+#view-settings .setting-card .primary-btn{background:#762a36;border:1px solid #a76d66}
+#view-settings .danger-card{background:#35231f;color:#f0dfc6;border-color:#81564a}
+#view-settings .danger-card:before{color:#c18c70;border-color:#76513e}
+#view-settings .danger-card h2{color:#f0dfc6}
+#view-settings .danger-card .muted{color:#c8ad91}
+#view-settings .danger-btn{background:#692b35;border:1px solid #a65d60;border-radius:1px}
+
+/* Shared paper-style empty states and responsive refinements */
+.empty-state{color:#80664d}
+#view-collections .empty-state,#view-words .empty-state{background:#ead9bd;border:1px solid #c5a77e;padding:34px;color:#71543a;font:italic 19px 'Cormorant Garamond',serif}
+@media(max-width:1050px){#view-stats .stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#view-settings .settings-grid{grid-template-columns:1fr}}
+@media(max-width:700px){
+ .view:not(#view-home)>.page-heading{min-height:170px;padding:20px 18px;display:block;background-position:center;background-size:cover}
+ .view:not(#view-home)>.page-heading:after{right:12px;top:10px;font-size:6px}
+ .view:not(#view-home)>.page-heading h1{font-size:45px;padding-right:25px}
+ .view:not(#view-home)>.page-heading .words-actions{margin-top:16px}
+ #view-collections .collection-grid{grid-template-columns:1fr;gap:16px}
+ #view-collections .collection-card{min-height:260px}
+ #view-words .toolbar{display:grid;grid-template-columns:1fr;padding:12px}
+ #view-words .word-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 58px!important;gap:8px;padding:13px 12px}
+ #view-words .word-row>*:nth-child(3){display:none}
+ #view-words .word-row.header>*:nth-child(3){display:none}
+ #view-words .word-main{font-size:20px}
+ #view-study .study-counter{display:inline-block;margin-top:14px}
+ #view-study .flashcard{min-height:420px;padding:48px 22px 26px}
+ #view-study .flashcard:before{left:22px;right:22px}
+ #view-study .flash-word{font-size:54px;margin-top:48px}
+ #view-study .rating-row{grid-template-columns:repeat(2,1fr);gap:8px}
+ #view-reading .reading-intro{padding:22px;min-height:190px;background-position:65% center}
+ #view-reading .reading-mark{display:none}
+ #view-reading .book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #view-reading .book-card{padding:9px}
+ #view-reading .book-cover{padding:13px}
+ #view-reading .book-cover strong{font-size:19px}
+ #view-stats .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #view-stats .stat-card{min-height:120px;padding:15px}
+ #view-stats .stat-card strong{font-size:34px;margin-top:12px}
+ #view-stats .chart-panel{padding:18px 14px}
+ #view-settings .setting-card{padding:22px 18px}
+}

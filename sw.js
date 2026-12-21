@@ -1,4 +1,4 @@
-const CACHE='wordvault-shell-v13';
+const CACHE='wordvault-shell-v15';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/icon.svg','./assets/editorial-statue.jpg','./assets/editorial-flower.jpg','./assets/editorial-books.jpg','./assets/editorial-window.jpg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))));
