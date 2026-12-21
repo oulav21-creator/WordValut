@@ -25,6 +25,10 @@
 Очистка данных сайта/браузера может удалить локальную базу и книги. Регулярно создавайте ZIP-копию и храните ее отдельно от устройства. На разных устройствах данные независимы до ручного переноса резервной копии.
 
 
-## Visual update v12
+## Visual update v13
 
 The interface follows the approved Modern Library direction: warm graphite surfaces, deep burgundy accents, calm typography, restrained book-cover styling, thin dividers, and smooth gradients. The previous SVG fractal-noise background has been removed entirely.
+
+
+## Visual design v13
+Editorial Library: warm chocolate and parchment palette, Cormorant Garamond editorial headings with Manrope interface text, burgundy accents, illustrated editorial image details, book-cover collection cards, and layered paper-like surfaces. No noise overlays or generic SaaS dashboard styling.

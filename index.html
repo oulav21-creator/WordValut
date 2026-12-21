@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#171719" />
+  <meta name="theme-color" content="#211813" />
   <meta name="description" content="WordVault — личное пространство для изучения английских слов." />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <title>WordVault</title>
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar">
-      <a class="brand" href="#home" aria-label="WordVault — главная"><span class="brand-mark">W</span><span>WordVault</span></a>
+      <a class="brand" href="#home" aria-label="WordVault — главная"><span class="brand-mark">W</span><span class="brand-wordmark">WordVault<small>LANGUAGE ARCHIVE</small></span></a>
       <nav class="side-nav" aria-label="Основная навигация">
         <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span>Главная</button>
         <button class="nav-item" data-view="collections"><span class="nav-icon">▤</span>Коллекции</button>
@@ -29,7 +29,7 @@
     </aside>
 
     <main class="main-area">
-      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">W</span>WordVault</div><div class="topbar-right"><span class="today-label" id="todayLabel"></span><button class="avatar" aria-label="Профиль">R</button></div></header>
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">W</span><span class="brand-wordmark">WordVault<small>LANGUAGE ARCHIVE</small></span></div><div class="topbar-right"><span class="today-label" id="todayLabel"></span><button class="avatar" aria-label="Профиль">R</button></div></header>
       <section id="view-home" class="view active">
         <div class="page-heading"><div><p class="eyebrow">ТВОЁ ПРОСТРАНСТВО ДЛЯ АНГЛИЙСКОГО</p><h1>Продолжим учиться?</h1><p class="muted">Небольшой шаг сегодня — большой результат со временем.</p></div><button class="primary-btn" data-action="add-word">＋ Добавить слово</button></div>
         <div class="overview-grid">
