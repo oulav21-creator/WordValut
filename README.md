@@ -38,7 +38,7 @@ Editorial Library: warm chocolate and parchment palette, Cormorant Garamond edit
 
 The home screen has been rebuilt around the approved Editorial Library reference: a large photographic editorial hero, a parchment daily-plan sheet, a current-reading feature, a compact monthly calendar, a personal archive panel, and editorial word/collection lists. The design uses the existing local editorial image assets and remains responsive on mobile. Core app navigation and data workflows are retained.
 
-## WordVault v15 — Editorial Library interiors
+## WordVault v16 — Editorial Library interiors
 
 This release extends the approved Editorial Library visual direction beyond the home screen:
 - Collections use illustrated catalogue-cover cards and parchment-style collection details.
@@ -48,6 +48,6 @@ This release extends the approved Editorial Library visual direction beyond the 
 - Statistics uses archival report cards and a parchment activity chart.
 - Settings uses folio-like panels, with destructive actions visually separated.
 - Section mastheads use the existing bundled editorial artwork; no new external image dependencies were added.
-- Service worker shell cache is `wordvault-shell-v15`.
+- Service worker shell cache is `wordvault-shell-v16`.
 
 Validation performed: `node --check app.js`, HTML ID uniqueness check (97 IDs, no duplicates), CSS brace-balance check, and ZIP integrity check. A full interactive Safari/macOS/iOS test has not been performed.
