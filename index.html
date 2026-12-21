@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#151313" />
+  <meta name="theme-color" content="#171719" />
   <meta name="description" content="WordVault — личное пространство для изучения английских слов." />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
@@ -66,7 +66,7 @@
 
       <section id="view-reading" class="view">
         <div class="page-heading"><div><p class="eyebrow">ЛИЧНАЯ БИБЛИОТЕКА</p><h1>Чтение</h1><p class="muted">Читай на английском и сохраняй полезные слова прямо из текста.</p></div><div class="words-actions"><button class="primary-btn" id="addBookBtn">＋ Добавить книгу</button><input id="bookFile" type="file" accept=".epub,.txt,.md,.pdf,application/epub+zip,text/plain,application/pdf" hidden></div></div>
-        <div id="readingLibrary"><div class="reading-intro panel"><div><span class="eyebrow">READ · NOTICE · REMEMBER</span><h2>Твоя следующая глава начинается здесь.</h2><p class="muted">Выделяй незнакомые слова и выражения — WordVault сохранит их вместе с контекстом.</p></div><div class="reading-mark">W<span>V</span></div></div><div class="section-heading"><div><p class="eyebrow">ТВОЯ ПОЛКА</p><h2>Моя библиотека</h2></div></div><div id="bookGrid" class="book-grid"></div></div>
+        <div id="readingLibrary"><div class="reading-intro panel"><div><span class="eyebrow">READ · NOTICE · REMEMBER</span><h2>Твоя следующая глава начинается здесь.</h2><p class="muted">Выделяй незнакомые слова и выражения — WordVault сохранит их вместе с контекстом.</p></div><div class="reading-mark">W<span>V</span></div></div><div class="section-heading"><div><p class="eyebrow">ТВОЯ ПОЛКА</p><h2>Моя библиотека <span class="muted" id="bookCount">0 / 3</span></h2></div></div><div id="bookGrid" class="book-grid"></div></div>
         <div id="readerPanel" class="reader-panel" hidden><div class="reader-toolbar"><button class="text-btn" id="backToBooks">← Библиотека</button><strong id="readerTitle">Книга</strong><div class="reader-tools"><button class="secondary-btn" id="readerTocBtn">Оглавление</button><button class="secondary-btn" id="readerSettingsBtn">Aa</button></div></div><div id="readerSettings" class="reader-settings" hidden><label>Шрифт<select id="readerFont"><option value="Georgia">Georgia</option><option value="Arial">Arial</option><option value="Inter">Inter</option><option value="Verdana">Verdana</option></select></label><label>Размер <input id="readerSize" type="range" min="15" max="30" value="20"></label><label>Интервал <input id="readerLine" type="range" min="13" max="22" value="17"></label><label>Фон<select id="readerTheme"><option value="dark">Графит</option><option value="paper">Теплая бумага</option><option value="light">Светлый</option></select></label></div><div id="readerContent" class="reader-content"></div><p class="reader-tip">Выдели слово или выражение в книге, чтобы добавить его в словарь.</p></div>
       </section>
 
@@ -78,7 +78,7 @@
 
       <section id="view-settings" class="view">
         <div class="page-heading"><div><p class="eyebrow">ПЕРСОНАЛИЗАЦИЯ</p><h1>Настройки</h1><p class="muted">Управляй своими данными и резервными копиями.</p></div></div>
-        <div class="settings-grid"><article class="panel setting-card"><h2>Резервная копия</h2><p class="muted">Сохрани слова и прогресс в JSON или восстанови их на другом устройстве.</p><div class="button-row"><button class="primary-btn" id="exportBtn">Экспортировать данные</button><button class="secondary-btn" id="importBackupBtn">Восстановить копию</button><button class="secondary-btn" id="mergeBackupBtn">Объединить с устройством</button><input type="file" id="backupFile" accept=".json,application/json" hidden /><input type="file" id="mergeBackupFile" accept=".json,application/json" hidden /></div></article><article class="panel setting-card danger-card"><h2>Очистить приложение</h2><p class="muted">Удалить все локальные слова, коллекции и статистику. Это действие нельзя отменить.</p><button class="danger-btn" id="clearBtn">Удалить все данные</button></article></div>
+        <div class="settings-grid"><article class="panel setting-card"><h2>Резервная копия</h2><p class="muted">Полная ZIP-копия: словарь, коллекции, история FSRS, настройки, позиции чтения и до 3 книг. Архив можно перенести на другое устройство.</p><div class="button-row"><button class="primary-btn" id="exportBtn">Создать ZIP-копию</button><button class="secondary-btn" id="importBackupBtn">Восстановить ZIP-копию</button><button class="secondary-btn" id="mergeBackupBtn">Объединить ZIP-копию</button><input type="file" id="backupFile" accept=".zip,application/zip,application/x-zip-compressed" hidden /><input type="file" id="mergeBackupFile" accept=".zip,application/zip,application/x-zip-compressed" hidden /></div></article><article class="panel setting-card danger-card"><h2>Очистить приложение</h2><p class="muted">Удалить все локальные слова, коллекции и статистику. Это действие нельзя отменить.</p><button class="danger-btn" id="clearBtn">Удалить все данные</button></article></div>
       </section>
       <footer class="app-footer">WordVault <span>·</span> Твой личный словарь</footer>
     </main>
